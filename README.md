@@ -1,6 +1,6 @@
 # work-speed
 
-An agent skill for fast, honest execution of small tasks.
+Make your jobs easy. An agent skill for fast, honest execution of small tasks.
 
 "Sat-set" is Indonesian slang for getting something done in one clean motion:
 fast, direct, no drama. This skill exists because agents love turning a

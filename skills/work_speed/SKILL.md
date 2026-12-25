@@ -1,6 +1,6 @@
 ---
 name: work_speed
-description: Execute small tasks fast without bluffing. Use the quickest reliable route first, timebox simple checks, cap retries, report blockers early, and finish with short evidence instead of long process narration.
+description: Make your jobs easy. Execute small tasks fast without bluffing. Use the quickest reliable route first, timebox simple checks, cap retries, report blockers early, and finish with short evidence instead of long process narration.
 ---
 
 # Work Speed

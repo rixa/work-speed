@@ -1,5 +1,5 @@
 name: "work_speed"
 title: "Work Speed"
-description: "Execute small tasks fast without bluffing: quickest reliable route first, timeboxed checks, capped retries, early blocker reports, and short evidence at the end."
+description: "Make your jobs easy. Execute small tasks fast without bluffing: quickest reliable route first, timeboxed checks, capped retries, early blocker reports, and short evidence at the end."
 category: "Work and knowledge"
 include_in_prompt: true
