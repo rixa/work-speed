@@ -1,6 +1,6 @@
-# muse-sat-set
+# work-speed
 
-A Muse skill for fast, honest execution of small tasks.
+An agent skill for fast, honest execution of small tasks.
 
 "Sat-set" is Indonesian slang for getting something done in one clean motion:
 fast, direct, no drama. This skill exists because agents love turning a
@@ -11,7 +11,7 @@ that was only attempted.
 
 ## What it does
 
-`sat_set_execution` teaches the agent to:
+`work_speed` teaches the agent to:
 
 - **Pick the fastest reliable route first** — memory and local files, then
   connector/API/CLI, then search or page fetch, and a live browser only
@@ -32,10 +32,10 @@ that was only attempted.
 
 ## Install
 
-Copy the skill folder into your Muse custom-skills directory:
+Copy the skill folder into your custom-skills directory:
 
 ```text
-skills/sat_set_execution/  ->  ~/workspace/custom-skills/sat_set_execution/
+skills/work_speed/  ->  ~/workspace/custom-skills/work_speed/
 ```
 
 Then start a new conversation so the skill list refreshes.
@@ -44,7 +44,7 @@ Then start a new conversation so the skill list refreshes.
 
 ```text
 skills/
-  sat_set_execution/
+  work_speed/
     SKILL.md     the skill itself
     skill.yaml   catalog metadata
 examples/
