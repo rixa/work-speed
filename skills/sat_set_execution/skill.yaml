@@ -1,5 +1,0 @@
-name: "sat_set_execution"
-title: "Sat-Set Execution"
-description: "Execute small tasks fast without bluffing: quickest reliable route first, timeboxed checks, capped retries, early blocker reports, and short evidence at the end."
-category: "Work and knowledge"
-include_in_prompt: true
